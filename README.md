@@ -6,14 +6,9 @@
 [Releases](https://github.com/ZJY-HSBL/CrowdWeave26/releases) ·
 [Research protocol](docs/EXPERIMENTS.md) · [Roadmap](docs/ROADMAP.md)
 
-CrowdWeave26 is an **experimental** PyTorch/Ultralytics research project.
-It preserves a pinned official YOLO26 source baseline and develops six
-independently ablatable mechanisms. The code does **not** yet establish
-novelty, higher AP, lower miss rate or a new state of the art.
+Pedestrian detection experiments on a pinned Ultralytics YOLO26 baseline, studying scale interference, occlusion and positive-sample assignment. Detection gains have not yet been established on real datasets.
 
-本仓库以固定提交的官方 YOLO26 为基线，研究密集行人场景中的尺度混叠、
-遮挡冲突与正样本竞争。所有改进均须通过真实数据消融、官方评测及多随机种子
-检验后才能形成论文结论；代码测试通过不代表检测精度提升。
+基于固定版本 YOLO26 的密集行人检测实验。目前已接入部分改进模块，尚未验证真实数据集上的精度收益。
 
 ## Research status / 研究进度
 
